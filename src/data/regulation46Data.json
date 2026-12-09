@@ -1,0 +1,224 @@
+[
+  {
+    "sno": "1.",
+    "particular": "Details of business",
+    "linkText": "https://example.com/company-in-breif.php",
+    "href": "/company-in-breif.php"
+  },
+  {
+    "sno": "1a.",
+    "particular": "Memorandum of Association and Articles of Association",
+    "linkText": "https://example.com/disclosures/item-1a",
+    "href": "https://example.com/disclosures/item-1a"
+  },
+  {
+    "sno": "1b.",
+    "particular": "Brief Profile of Board of Directors including directorship and full-time positions in body corporates",
+    "linkText": "https://example.com/disclosures/item-1b",
+    "href": "https://example.com/disclosures/item-1b"
+  },
+  {
+    "sno": "2.",
+    "particular": "Terms and conditions of appointment of Independent Directors",
+    "linkText": "https://example.com/disclosures/item-2",
+    "href": "https://example.com/disclosures/item-2"
+  },
+  {
+    "sno": "3.",
+    "particular": "Composition of Board and Board Committees",
+    "linkText": "https://example.com/disclosures/item-3",
+    "href": "https://example.com/disclosures/item-3"
+  },
+  {
+    "sno": "4.",
+    "particular": "Code of Conduct of Board of Directors and Senior Management Personnel",
+    "linkText": "https://example.com/disclosures/item-4",
+    "href": "https://example.com/disclosures/item-4"
+  },
+  {
+    "sno": "5.",
+    "particular": "Details of establishment of vigil mechanism/ Whistle Blower policy",
+    "linkText": "https://example.com/disclosures/item-5",
+    "href": "https://example.com/disclosures/item-5"
+  },
+  {
+    "sno": "6.",
+    "particular": "Criteria of making payments to non-executive directors",
+    "linkText": "https://example.com/disclosures/item-6",
+    "href": "https://example.com/disclosures/item-6"
+  },
+  {
+    "sno": "7.",
+    "particular": "Policy on dealing with related party transactions",
+    "linkText": "https://example.com/disclosures/item-7",
+    "href": "https://example.com/disclosures/item-7"
+  },
+  {
+    "sno": "8.",
+    "particular": "Policy for determining ‘material’ subsidiaries",
+    "linkText": "https://example.com/disclosures/item-8",
+    "href": "https://example.com/disclosures/item-8"
+  },
+  {
+    "sno": "9.",
+    "particular": "Details of familiarization programmes imparted to independent directors",
+    "linkText": "https://example.com/disclosures/item-9",
+    "href": "https://example.com/disclosures/item-9"
+  },
+  {
+    "sno": "10.",
+    "particular": "Email address for grievance redressal and other relevant details",
+    "linkText": "https://example.com/disclosures/item-10",
+    "href": "/flip?name=Zjc1OTYzMjQwMGZiYjE5MjI0ZjU2OGQwM2VlNDE3YTIucGRm&path=dXBsb2Fkcy9pbnZlc3Rvcl9kb2N1bWVudHMv"
+  },
+  {
+    "sno": "11.",
+    "particular": "Contact information of the designated officials of the listed entity who are responsible for assisting and handling investor grievances*",
+    "linkText": "https://example.com/disclosures/item-11",
+    "href": "/flip?name=Zjc1OTYzMjQwMGZiYjE5MjI0ZjU2OGQwM2VlNDE3YTIucGRm&path=dXBsb2Fkcy9pbnZlc3Rvcl9kb2N1bWVudHMv"
+  },
+  {
+    "sno": "12.",
+    "particular": "Financial information - Notice & Outcome of meeting of the Board of Directors",
+    "linkText": "https://example.com/disclosures/item-12",
+    "href": "https://example.com/disclosures/item-12"
+  },
+  {
+    "sno": "13.",
+    "particular": "Financial information - Financial Results",
+    "linkText": "https://example.com/disclosures/item-13",
+    "href": "https://example.com/disclosures/item-13"
+  },
+  {
+    "sno": "14.",
+    "particular": "Shareholding Pattern",
+    "linkText": "https://example.com/disclosures/item-14",
+    "href": "https://example.com/disclosures/item-14"
+  },
+  {
+    "sno": "15.",
+    "particular": "Financial information - Annual Report",
+    "linkText": "https://example.com/disclosures/item-15",
+    "href": "https://example.com/disclosures/item-15"
+  },
+  {
+    "sno": "16.",
+    "particular": "Disclosures under Regulation 47(1)(b) - Newspaper Advertisements",
+    "linkText": "https://example.com/disclosures/item-16",
+    "href": "https://example.com/disclosures/item-16"
+  },
+  {
+    "sno": "17.",
+    "particular": "Disclosures under Regulation 47(1)(d) - Newspaper Advertisements",
+    "linkText": "https://example.com/disclosures/item-17",
+    "href": "https://example.com/disclosures/item-17"
+  },
+  {
+    "sno": "18.",
+    "particular": "Secretarial compliance report as per sub-regulation (2) of regulation 24A",
+    "linkText": "https://example.com/disclosures/item-18",
+    "href": "https://example.com/disclosures/item-18"
+  },
+  {
+    "sno": "19.",
+    "particular": "Subsidiary Company - Annual Report",
+    "linkText": "https://example.com/disclosures/item-19",
+    "href": "https://example.com/disclosures/item-19"
+  },
+  {
+    "sno": "20.",
+    "particular": "Subsidiary Company - Secretarial Audit Report",
+    "linkText": "https://example.com/disclosures/item-20",
+    "href": "https://example.com/disclosures/item-20"
+  },
+  {
+    "sno": "21.",
+    "particular": "Credit Ratings",
+    "linkText": "https://example.com/disclosures/item-21",
+    "href": "https://example.com/disclosures/item-21"
+  },
+  {
+    "sno": "22.",
+    "particular": "Policy for determination of materiality of events or information required under clause (ii), sub-regulation (4) of regulation 30",
+    "linkText": "https://example.com/disclosures/item-22",
+    "href": "https://example.com/disclosures/item-22"
+  },
+  {
+    "sno": "23.",
+    "particular": "Disclosure of contact details of key managerial personnel",
+    "linkText": "https://example.com/disclosures/item-23",
+    "href": "https://example.com/disclosures/item-23"
+  },
+  {
+    "sno": "24.",
+    "particular": "Disclosures under Regulation 30(8)",
+    "linkText": "https://example.com/disclosures/item-24",
+    "href": "https://example.com/disclosures/item-24"
+  },
+  {
+    "sno": "25.",
+    "particular": "Statements of deviation(s) or variation(s) as specified in regulation 32*",
+    "linkText": "Not applicable",
+    "href": null
+  },
+  {
+    "sno": "26.",
+    "particular": "Dividend distribution policy",
+    "linkText": "https://example.com/disclosures/item-26",
+    "href": "https://example.com/disclosures/item-26"
+  },
+  {
+    "sno": "27.",
+    "particular": "Annual return as provided under section 92 of the Companies Act, 2013*",
+    "linkText": "https://example.com/disclosures/item-27",
+    "href": "https://example.com/disclosures/item-27"
+  },
+  {
+    "sno": "28.",
+    "particular": "Related Party Disclosure",
+    "linkText": "https://example.com/disclosures/item-28",
+    "href": "https://example.com/disclosures/item-28"
+  },
+  {
+    "sno": "29.",
+    "particular": "Unclaimed dividend & IEPF",
+    "linkText": "https://example.com/disclosures/item-29",
+    "href": "https://example.com/disclosures/item-29"
+  },
+  {
+    "sno": "30.",
+    "particular": "Other Information",
+    "linkText": "https://example.com/disclosures/item-30",
+    "href": "https://example.com/disclosures/item-30"
+  },
+  {
+    "sno": "31.",
+    "particular": "SEBI Circular",
+    "linkText": "https://example.com/disclosures/item-31",
+    "href": "https://example.com/disclosures/item-31"
+  },
+  {
+    "sno": "32.",
+    "particular": "Corporate Governance",
+    "linkText": "https://example.com/disclosures/item-32",
+    "href": "https://example.com/disclosures/item-32"
+  },
+  {
+    "sno": "33.",
+    "particular": "Investor Downloads",
+    "linkText": "https://example.com/disclosures/item-33",
+    "href": "https://example.com/disclosures/item-33"
+  },
+  {
+    "sno": "34.",
+    "particular": "Policies",
+    "linkText": "https://example.com/disclosures/item-34",
+    "href": "https://example.com/disclosures/item-34"
+  },
+  {
+    "sno": "35.",
+    "particular": "Postal Ballot",
+    "linkText": "https://example.com/disclosures/item-35",
+    "href": "https://example.com/disclosures/item-35"
+  }
+]

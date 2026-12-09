@@ -1,0 +1,180 @@
+{
+  "cotton-melange-yarn.php": {
+    "title": "Cotton Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/100-Cotton-Bleached-Melange-yarn.jpg",
+        "title": "100% Cotton & Bleached Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>As per Requirement",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/Polyester-Blend-Melange-Yarn.jpg",
+        "title": "100% Polyester Blend Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/Bamboo-Organic-Blends-Melange-Yarn.jpg",
+        "title": "Bamboo & Natural Blends Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/100-Cotton-Melange-Yarn.jpg",
+        "title": "100% Cotton Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/Classic-Melange-Yarn.jpg",
+        "title": "Classic Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/Combed-Cotton-Melange-Yarn.jpg",
+        "title": "Combed Cotton Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/cotton-melange-yarn/Cotton-Melange-Yarn.jpg",
+        "title": "Cotton Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      }
+    ]
+  },
+  "viscose-melange-yarn.php": {
+    "title": "Viscose Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/viscose-melange-yarn/100-Viscose-Melange-Yarn.jpg",
+        "title": "100% Viscose Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>As per Requirements Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/viscose-melange-yarn/Spun-Viscose-Melange-Yarn.jpg",
+        "title": "Spun Viscose Melange Yarn",
+        "metas": [
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/viscose-melange-yarn/Viscose-Melange-Yarn.jpg",
+        "title": "Viscose Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>3000 Per Month",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      }
+    ]
+  },
+  "polyester-melange-yarn.php": {
+    "title": "Polyester Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/polyester-melange-yarn/Dyed-Polyester-Melange-Yarn.jpg",
+        "title": "Dyed Polyester Melange Yarn",
+        "metas": [
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      },
+      {
+        "img": "/assets/img/product/polyester-melange-yarn/Polyester-Melange-Yarn.jpg",
+        "title": "Polyester Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>As per Requirement",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      }
+    ]
+  },
+  "slub-melange-yarn.php": {
+    "title": "Slub Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/slub-melange-yarn/Injection-Slub-Melange-Yarn.jpg",
+        "title": "Injection Slub Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>250 Per Week",
+          "<strong>Delivery Time:</strong><br/>3 Days"
+        ]
+      },
+      {
+        "img": "/assets/img/product/slub-melange-yarn/Slub-Melange-Yarn.jpg",
+        "title": "Slub Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>As per Requirement",
+          "<strong>Delivery Time:</strong><br/>1 Week"
+        ]
+      }
+    ]
+  },
+  "neps-melange-yarn.php": {
+    "title": "Neps Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/neps-melange-yarn/Neps-Melange-Yarn.jpg",
+        "title": "Neps Melange Yarn",
+        "metas": []
+      },
+      {
+        "img": "/assets/img/product/neps-melange-yarn/Neps-Melange-Yarn.jpg",
+        "title": "Specialty Neps Melange Yarn",
+        "metas": []
+      }
+    ]
+  },
+  "fancy-melange-yarn.php": {
+    "title": "Fancy Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/fancy-melange-yarn/Fancy-Melange-Yarn.jpg",
+        "title": "Fancy Melange Yarn",
+        "metas": []
+      }
+    ]
+  },
+  "grindle-melange-yarn.php": {
+    "title": "Grindle Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/grindle-melange-yarn/Grindle-Melange-Yarn.jpg",
+        "title": "Grindle Melange Yarn",
+        "metas": []
+      }
+    ]
+  },
+  "cut-thread-melange-yarn.php": {
+    "title": "Cut Thread Melange Yarn",
+    "items": [
+      {
+        "img": "/assets/img/product/cut-thread-melange-yarn/Cut-Thread-Melange-Yarn.jpg",
+        "title": "Cut Thread Melange Yarn",
+        "metas": [
+          "<strong>Supply Ability:</strong><br/>5000 Kilograms Per Week",
+          "<strong>Delivery Time:</strong><br/>3 Days"
+        ]
+      }
+    ]
+  }
+}
