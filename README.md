@@ -70,3 +70,16 @@ npm run preview
 
 ### Shades Catalog (Desktop)
 ![X Company Shades Catalog](docs/screenshots/shades-catalog.png)
+
+### Products Page (Desktop)
+![X Company Products Page](docs/screenshots/products-desktop.png)
+
+### About Page (Desktop)
+![X Company About Page](docs/screenshots/about-desktop.png)
+
+### Contact Page (Desktop)
+![X Company Contact Page](docs/screenshots/contact-desktop.png)
+
+### Home Page (Mobile — 390×844)
+<img src="docs/screenshots/home-mobile.png" alt="X Company Mobile Home Page" width="320" />
+
